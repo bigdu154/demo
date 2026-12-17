@@ -5,3 +5,4 @@
 DNS, TCP, HTTP, TLS, RDMA
 
 - [InfiniBand란 무엇인가?](infiniband.md)
+- [IPoIB ping이 되면 GPUDirect RDMA도 될까?](rdma.md)

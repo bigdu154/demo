@@ -6,7 +6,17 @@
 
 - [ ] [NVIDIA Dynamo를 쓰려면 InfiniBand가 꼭 필요할까?](../ai-infra/dynamo/README.md)
 - [ ] [인피니밴드는 어떤 네트워크일까?](../network/infiniband.md)
-- [ ] RDMA와 GPUDirect RDMA는 어떤 차이가 있을까?
+- [ ] [RDMA와 GPUDirect RDMA는 어떤 차이가 있을까?](../network/rdma.md)
+
+## Dynamo 실습 진행 기록
+
+- [x] [Operator 설치, vLLM 준비, DGD 역할 설정과 추론 정상 응답 확인](../ai-infra/dynamo/prefill-decode.md)
+- [x] [RDMA 장치와 보조 인터페이스 노출 확인](../kubernetes/rdma.md)
+- [ ] [포트 DOWN 원인 확인과 링크 복구, IPoIB 및 RDMA 재검증](../troubleshooting/infiniband-link-down.md)
+- [ ] [요청별 KV 캐시 수신과 UCX 프로토콜 확인](../ai-infra/dynamo/prefill-decode.md)
+- [ ] [동일 노드 CUDA IPC와 NVLink 경로 확인](../hardware/cuda-ipc.md)
+- [ ] [K9s CPU 사용량과 리소스 설정 대조](../kubernetes/k9s-metrics.md)
+- [ ] [통합형과 P/D, TCP와 RDMA 비교 후 Nsight 분석](../ai-infra/dynamo/benchmark.md)
 
 ## 다음에 볼 것
 

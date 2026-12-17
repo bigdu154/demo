@@ -14,5 +14,7 @@ RDMA는 한 서버가 다른 서버의 허용된 메모리 영역에 직접 데�
 
 ## 어디에 쓰일까?
 
+- [IPoIB와 GPUDirect RDMA 비교](rdma.md)
+
 - [NVIDIA Dynamo에서 노드 간 전송이 필요한 경우](../ai-infra/dynamo/README.md)
 - [Linux 커널의 InfiniBand 및 RDMA 문서](https://docs.kernel.org/infiniband/index.html)

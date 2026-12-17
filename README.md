@@ -6,7 +6,7 @@
 
 ## 지금 보는 주제
 
-[NVIDIA Dynamo 인프라 요청](ai-infra/dynamo/README.md) → [InfiniBand란 무엇인가?](network/infiniband.md)
+[NVIDIA Dynamo P/D 분리 실습](ai-infra/dynamo/README.md) → [InfiniBand란 무엇인가?](network/infiniband.md)
 
 ## 분야별 목차
 
