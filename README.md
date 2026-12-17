@@ -1,53 +1,38 @@
 # 일하다 생긴 질문들
 
-바쁠 때는 **궁금한 점을 한 줄만** 적는다. 답을 확인하면 주제별 폴더에 글을 쓰고, 질문에 글 링크를 걸어 체크한다.
+[공부 목록](roadmap/README.md) · [노트 양식](templates/note.md) · [작성 규칙](AGENTS.md)
 
-## 다음에 볼 것
+바쁠 때는 공부 목록에 질문만 한 줄 적는다. 답을 찾으면 해당 분야에 노트를 쓰고 질문에서 바로 열 수 있게 연결한다.
 
-먼저 떠오른 질문을 맨 위에 추가한다. 아래는 시작용 예시다.
+## 지금 보는 주제
 
-- [ ] 연결 타임아웃과 읽기 타임아웃은 각각 언제 발생할까?
-- [ ] 메모리가 남아 있는데도 프로세스가 OOM으로 종료될 수 있을까?
-- [ ] Docker 컨테이너 안에서 localhost는 어디를 가리킬까?
-- [ ] Kubernetes에서 Pod가 Running인데 왜 요청을 받지 못할까?
-- [ ] 인덱스가 있는데도 DB가 테이블 전체를 읽는 이유는 뭘까?
-- [ ] Java에서 HashMap의 키를 넣은 뒤 변경하면 왜 조회가 실패할까?
-- [ ] 해시 충돌이 많아지면 탐색 시간은 어떻게 달라질까?
+[NVIDIA Dynamo 인프라 요청](ai-infra/dynamo/README.md) → [InfiniBand란 무엇인가?](network/infiniband.md)
 
-## 노트 둘 곳
+## 분야별 목차
 
-첫 글을 쓸 때 폴더를 만든다. 여러 분야에 걸친 질문은 다시 찾을 때 가장 먼저 떠오를 곳에 한 번만 쓴다.
+| 분야 | 다룰 내용 |
+| --- | --- |
+| [AI 인프라](ai-infra/README.md) | 분산 추론, 모델 서빙, GPU 통신 |
+| [네트워크](network/README.md) | DNS, TCP, HTTP, TLS, RDMA |
+| [운영체제](os/README.md) | 프로세스, 스레드, 메모리, 파일 시스템 |
+| [Docker](docker/README.md) | 이미지, 격리, 볼륨, 네트워크 |
+| [Kubernetes](kubernetes/README.md) | Pod, Service, 배포, 장치 할당 |
+| [하드웨어](hardware/README.md) | GPU, PCIe, NVLink |
+| [데이터베이스](database/README.md) | 실행 계획, 인덱스, 트랜잭션, 락 |
+| [프로그래밍 언어](languages/README.md) | 언어별 문법, 런타임, 표준 라이브러리 |
+| [프레임워크](frameworks/README.md) | Spring, 요청 처리, 의존성 주입 |
+| [알고리즘](algorithms/README.md) | 탐색, 정렬, 동적 계획법 |
+| [자료구조](data-structures/README.md) | 해시 테이블, 트리, 그래프 |
+| [아키텍처](architecture/README.md) | 설계 결정, 분산 시스템, 장애 대응 |
+| [DevOps](devops/README.md) | CI/CD, 모니터링, 배포 자동화 |
+| [문제 해결](troubleshooting/README.md) | 증상, 재현 조건, 원인, 해결과 검증 |
 
-| 주제 | 경로 | 다룰 내용 |
-| --- | --- | --- |
-| 네트워크 | `network/` | DNS, TCP, HTTP, TLS |
-| 운영체제 | `os/` | 프로세스, 스레드, 메모리, 파일 시스템 |
-| Docker | `docker/` | 이미지, 볼륨, 컨테이너 네트워크 |
-| Kubernetes | `kubernetes/` | Pod, Service, 배포, 장애 진단 |
-| 데이터베이스 | `database/` | 실행 계획, 인덱스, 트랜잭션, 락 |
-| 프로그래밍 언어 | `languages/java/` 등 | 언어별 문법, 런타임, 표준 라이브러리 |
-| 알고리즘 | `algorithms/` | 탐색, 정렬, 동적 계획법 |
-| 자료구조 | `data-structures/` | 해시 테이블, 트리, 그래프 |
+## 검색
 
-## 질문 하나에 글 하나
+GitHub 검색창에 아래처럼 입력하고 Code 탭을 연다.
 
-예를 들어 `kubernetes/running-but-not-ready.md`에 아래 형식으로 적는다. 업무 사례는 회사명, 내부 주소, 인증 정보, 고객 데이터를 제거하고 작은 예제로 바꾼다.
+- [인피니밴드 관련 글](https://github.com/search?q=repo%3Abigdu154%2Fdemo+InfiniBand&type=code) — `repo:bigdu154/demo InfiniBand`
+- AI 인프라 안에서만 찾기 — `repo:bigdu154/demo path:ai-infra/ RDMA`
+- 태그 줄에서 찾기 — `repo:bigdu154/demo /tags:.*dynamo/`
 
-```md
-# Pod가 Running인데 왜 요청을 받지 못할까?
-
-## 한 줄 답
-Running은 Pod의 실행 단계이고, Service가 트래픽을 보낼 준비가 됐는지는 Ready 조건으로 확인한다.
-
-## 관찰한 상황
-어떤 환경에서 무엇을 기대했고 실제로는 어떤 일이 생겼나?
-
-## 확인 과정
-어떤 가설을 세웠고 어떤 명령이나 실험 결과로 판단했나?
-
-## 다음에 같은 일이 생기면
-가장 먼저 확인할 항목과 그 이유를 적는다.
-
-## 참고
-공식 문서 링크와 확인한 버전을 남긴다.
-```
+로컬에서는 `git grep -inE '인피니밴드|InfiniBand' -- '*.md'`로 찾는다.
